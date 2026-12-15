@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jochim Thilaharaj</h1>
-<h3 align="center">A passionate frontend developer from SRILANKA</h3>
+<h3 align="center">A passionate Full stack developer from SRILANKA</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jochimthilaharaj2001&label=Profile%20views&color=0e75b6&style=flat" alt="jochimthilaharaj2001" /> </p>
 
